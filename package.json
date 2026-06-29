@@ -1,0 +1,11 @@
+{
+  "scripts": {
+    "start": "live-server --host=127.0.0.1 --port=5500 --open=index.html"
+  },
+  "dependencies": {
+    "cors": "^2.8.6"
+  },
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}
